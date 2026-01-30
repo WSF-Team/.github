@@ -9,8 +9,7 @@ We also provide a **free, beginner-friendly guide** that shows how to sideload a
 ## What we do
 - Affordable signing certificates  
 - Free sideloading alternative  
-- Clear guides for beginners  
-- Open projects on GitHub  
+- Clear guides for beginners   
 
 No nonsense, no fake promises. Just practical tools.
 
