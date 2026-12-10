@@ -18,9 +18,5 @@ No nonsense, no fake promises. Just practical tools.
 - X (Twitter): https://x.com/wsf_team
 - GitHub: https://github.com/WSF-Team 
 
-## Support the project
-If you like what we do and want to help keep things running:
-- Ko-fi: https://ko-fi.com/hause56
-
 ## Our work
 Check out our repositories below. If you find something useful, a star helps more than you think ⭐
