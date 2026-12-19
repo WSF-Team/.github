@@ -11,12 +11,14 @@ We also provide a **free, beginner-friendly guide** that shows how to sideload a
 - Free sideloading alternative  
 - Clear guides for beginners   
 
-No nonsense, no fake promises. Just practical tools.
-
 ## Links
 - Website: https://wsfteam.xyz
 - X (Twitter): https://x.com/wsf_team
-- GitHub: https://github.com/WSF-Team 
+- GitHub: https://github.com/WSF-Team
+- Discords:
+  - https://discord.gg/kwvwkCBhxT
+  - https://discord.gg/y4NPdmFPuS
+  - https://discord.gg/DVwbfcJEV8
 
 ## Our work
-Check out our repositories below. If you find something useful, a star helps more than you think ⭐
+Check out our repositories below. If you find something useful, a star helps a lot!
